@@ -10,6 +10,8 @@
 * Arduino IDE
 * Arduino C++
 * Onshape
+* Cura<img width="605" height="417" alt="Screenshot 2026-12-08 at 11 30 27 PM" src="https://github.com/user-attachments/assets/4b9ac731-dde1-4efe-84f5-76952a41f590" />
+
 * 3d printer
 * Servo motor
 * Jumper cables
@@ -30,13 +32,14 @@
 * Use Cura to slice and 3d print (do two separate prints so that there is enough room for all parts
 * Paint pieces to fit your creative vision
 * Attach vinyl and vinyl label to the lid
-* Wire servo motor to ESP32 following _these_ connections: INSERT CONNECTIONS
+* Wire servo motor to ESP32 following _these_ connections:
+  <img width="599" height="344" alt="Screenshot 2026-12-08 at 11 30 47 PM" src="https://github.com/user-attachments/assets/a924c753-2221-4988-b48e-a16b0566332e" />
 * Rest servo motor in its stand
 * Use blue tape to attach the ESP32 so that the screen fits in the window (it is helpful to tape one half of the ESP32 via the usb-c cable connector)
 * Attach the custom tonearm to the servo horn
 ### Arduino setup
 * Go to Library Manager (Tools > Manage Library) then search for and install the above libraries
-* Open SKETCHNAME
+* Open RecordPlayerCode/RecordPlayerCode.ino in Arduino
 ### Spotify API setup
 * Log into the Spotify developer application
 * Create a Spotify developer application
@@ -45,7 +48,6 @@
 * Run spotify_test.py
 * Get your refresh token
 * Create a file named secrets.h in Arduino sketch and add Client ID, Client Secret, and refresh token
-* Ensure certificates.h file is in Arduino sketch
 ### Wifi
 * Change the network name and password in Arduino code to match your desired wifi
 ### Uploading
