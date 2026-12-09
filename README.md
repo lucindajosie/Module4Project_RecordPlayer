@@ -48,7 +48,7 @@
 * Put the generated certificates.h file in Arduino sketch
 ### Wifi
 * Change the network name and password in Arduino code to match your desired wifi
-## Uploading
+### Uploading
 * Connect your ESP32 to your computer with a usb-c cable (the cable should stick out the slot in the back of the enclosure)
 * Select your board (Tools > Boards > esp32 > ESP32 Dev Module)
 * Select your port (Tools > Port > _your_port_)
