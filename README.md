@@ -45,7 +45,7 @@
 * Run spotify_test.py
 * Get your refresh token
 * Create a file named secrets.h in Arduino sketch and add Client ID, Client Secret, and refresh token
-* Put the generated certificates.h file in Arduino sketch
+* Ensure certificates.h file is in Arduino sketch
 ### Wifi
 * Change the network name and password in Arduino code to match your desired wifi
 ### Uploading
