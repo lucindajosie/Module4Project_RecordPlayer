@@ -3,7 +3,7 @@
 
 <img width="360" height="202" alt="IMG_8951_github" src="https://github.com/user-attachments/assets/1835d8a4-ed2f-42bc-b5a2-e2bc6447e80b" />
 
-## Prerequisite: must have Spotify premium
+#### ‼️Prerequisite: must have Spotify premium‼️
 
 ## Components
 * ESP32
