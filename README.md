@@ -10,8 +10,7 @@
 * Arduino IDE
 * Arduino C++
 * Onshape
-* Cura<img width="605" height="417" alt="Screenshot 2026-12-08 at 11 30 27 PM" src="https://github.com/user-attachments/assets/4b9ac731-dde1-4efe-84f5-76952a41f590" />
-
+* Cura
 * 3d printer
 * Servo motor
 * Jumper cables
